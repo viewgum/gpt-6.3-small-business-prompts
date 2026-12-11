@@ -1,0 +1,353 @@
+[
+  {
+    "kind": "hair-salons",
+    "name": "a hair salon",
+    "page": "https://viewgum.com/for/hair-salons",
+    "prompts": [
+      {
+        "id": "script",
+        "title": "A 30-second video script",
+        "text": "Write a 30-second vertical video script for my hair salon.\nBusiness: [name] in [town or area].\nWho will watch: people near [area] on TikTok, Instagram Reels and YouTube Shorts. Someone choosing a salon wants to know what a first visit is like, and whether you do the look they have in mind.\nWhat I want them to do: [book a first visit online].\nTopic: [a question customers ask you, such as what happens at a first color appointment].\nRules: open on the question in the first line, with no greeting and no business name. Plain words. 75 to 98 words. One ask at the end. Leave out: What a product or service does to hair or skin, promised or lasting results, and a client's photo without their written permission.\nThen give me three other first lines.\nBefore you answer, count the words and list every claim I should check."
+      },
+      {
+        "id": "photo",
+        "title": "A 15-second script from a photo",
+        "text": "[Attach a photo: a finished cut or color (with the client's written permission).]\nWrite a 15-second vertical video script about this photo for my hair salon.\nBusiness: [name] in [town or area].\nWhat I want viewers to do: [book a first visit online].\nRules: the first line names one thing you can see in the photo. Use only what is in the photo and what I tell you: no made-up details, prices or results. 37 to 49 words. Leave out: What a product or service does to hair or skin, promised or lasting results, and a client's photo without their written permission.\nThen tell me anything in the photo you were unsure about."
+      },
+      {
+        "id": "posts",
+        "title": "Post copy for each app",
+        "text": "Here is the script of a vertical video for my hair salon: [paste the script].\nWrite the post copy for each app: a short title for YouTube Shorts, and a caption each for TikTok, Instagram Reels and Facebook Reels, each with three to five hashtags, one of them the town or area.\nKeep every claim the script makes and add none. Leave out: What a product or service does to hair or skin, promised or lasting results, and a client's photo without their written permission.\nBefore you answer, check each title and caption against that list."
+      },
+      {
+        "id": "topics",
+        "title": "A month of video topics",
+        "text": "I run a hair salon in [area]. Someone choosing a salon wants to know what a first visit is like, and whether you do the look they have in mind.\nList 12 questions people ask before they hire or visit a hair salon like mine, in the words they would use.\nFor each one, give a first line for a 30-second video and the one thing to do at the end.\nLeave out anything that needs a price, a date or a promise I have not given you."
+      }
+    ]
+  },
+  {
+    "kind": "painters",
+    "name": "a painting company",
+    "page": "https://viewgum.com/for/painters",
+    "prompts": [
+      {
+        "id": "script",
+        "title": "A 30-second video script",
+        "text": "Write a 30-second vertical video script for my painting company.\nBusiness: [name] in [town or area].\nWho will watch: people near [area] on TikTok, Instagram Reels and YouTube Shorts. Homeowners choosing a painter want to see how the prep is done, how long the job takes and how their home is protected.\nWhat I want them to do: [book an estimate on our website].\nTopic: [a question customers ask you, such as how to tell when outside paint needs redoing].\nRules: open on the question in the first line, with no greeting and no business name. Plain words. 75 to 98 words. One ask at the end. Leave out: Lead-safe certification unless your firm holds it, promised results that depend on the surface or the weather, and a client's home without their written permission.\nThen give me three other first lines.\nBefore you answer, count the words and list every claim I should check."
+      },
+      {
+        "id": "photo",
+        "title": "A 15-second script from a photo",
+        "text": "[Attach a photo: a wall mid-prep: scraped, sanded or primed.]\nWrite a 15-second vertical video script about this photo for my painting company.\nBusiness: [name] in [town or area].\nWhat I want viewers to do: [book an estimate on our website].\nRules: the first line names one thing you can see in the photo. Use only what is in the photo and what I tell you: no made-up details, prices or results. 37 to 49 words. Leave out: Lead-safe certification unless your firm holds it, promised results that depend on the surface or the weather, and a client's home without their written permission.\nThen tell me anything in the photo you were unsure about."
+      },
+      {
+        "id": "posts",
+        "title": "Post copy for each app",
+        "text": "Here is the script of a vertical video for my painting company: [paste the script].\nWrite the post copy for each app: a short title for YouTube Shorts, and a caption each for TikTok, Instagram Reels and Facebook Reels, each with three to five hashtags, one of them the town or area.\nKeep every claim the script makes and add none. Leave out: Lead-safe certification unless your firm holds it, promised results that depend on the surface or the weather, and a client's home without their written permission.\nBefore you answer, check each title and caption against that list."
+      },
+      {
+        "id": "topics",
+        "title": "A month of video topics",
+        "text": "I run a painting company in [area]. Homeowners choosing a painter want to see how the prep is done, how long the job takes and how their home is protected.\nList 12 questions people ask before they hire or visit a painting company like mine, in the words they would use.\nFor each one, give a first line for a 30-second video and the one thing to do at the end.\nLeave out anything that needs a price, a date or a promise I have not given you."
+      }
+    ]
+  },
+  {
+    "kind": "restaurants",
+    "name": "a restaurant",
+    "page": "https://viewgum.com/for/restaurants",
+    "prompts": [
+      {
+        "id": "script",
+        "title": "A 30-second video script",
+        "text": "Write a 30-second vertical video script for my restaurant.\nBusiness: [name] in [town or area].\nWho will watch: people near [area] on TikTok, Instagram Reels and YouTube Shorts. People deciding where to eat want one dish they can picture and a reason to come this week.\nWhat I want them to do: [order ahead on our website, or come in tonight].\nTopic: [a question customers ask you, such as what to order on a first visit].\nRules: open on the question in the first line, with no greeting and no business name. Plain words. 75 to 98 words. One ask at the end. Leave out: Allergen, gluten-free, organic or local claims your kitchen hasn't confirmed, and alcohol shown to or aimed at anyone under 21.\nThen give me three other first lines.\nBefore you answer, count the words and list every claim I should check."
+      },
+      {
+        "id": "photo",
+        "title": "A 15-second script from a photo",
+        "text": "[Attach a photo: one dish.]\nWrite a 15-second vertical video script about this photo for my restaurant.\nBusiness: [name] in [town or area].\nWhat I want viewers to do: [order ahead on our website, or come in tonight].\nRules: the first line names one thing you can see in the photo. Use only what is in the photo and what I tell you: no made-up details, prices or results. 37 to 49 words. Leave out: Allergen, gluten-free, organic or local claims your kitchen hasn't confirmed, and alcohol shown to or aimed at anyone under 21.\nThen tell me anything in the photo you were unsure about."
+      },
+      {
+        "id": "posts",
+        "title": "Post copy for each app",
+        "text": "Here is the script of a vertical video for my restaurant: [paste the script].\nWrite the post copy for each app: a short title for YouTube Shorts, and a caption each for TikTok, Instagram Reels and Facebook Reels, each with three to five hashtags, one of them the town or area.\nKeep every claim the script makes and add none. Leave out: Allergen, gluten-free, organic or local claims your kitchen hasn't confirmed, and alcohol shown to or aimed at anyone under 21.\nBefore you answer, check each title and caption against that list."
+      },
+      {
+        "id": "topics",
+        "title": "A month of video topics",
+        "text": "I run a restaurant in [area]. People deciding where to eat want one dish they can picture and a reason to come this week.\nList 12 questions people ask before they hire or visit a restaurant like mine, in the words they would use.\nFor each one, give a first line for a 30-second video and the one thing to do at the end.\nLeave out anything that needs a price, a date or a promise I have not given you."
+      }
+    ]
+  },
+  {
+    "kind": "cafes",
+    "name": "a coffee shop",
+    "page": "https://viewgum.com/for/cafes",
+    "prompts": [
+      {
+        "id": "script",
+        "title": "A 30-second video script",
+        "text": "Write a 30-second vertical video script for my coffee shop.\nBusiness: [name] in [town or area].\nWho will watch: people near [area] on TikTok, Instagram Reels and YouTube Shorts. A cafe sells the stop on the way somewhere: what to order, and when you're open.\nWhat I want them to do: [stop in on the way to work].\nTopic: [a question customers ask you, such as what to try if you've never been in].\nRules: open on the question in the first line, with no greeting and no business name. Plain words. 75 to 98 words. One ask at the end. Leave out: Organic, local or allergen claims about your coffee, milk or food unless you've confirmed them.\nThen give me three other first lines.\nBefore you answer, count the words and list every claim I should check."
+      },
+      {
+        "id": "photo",
+        "title": "A 15-second script from a photo",
+        "text": "[Attach a photo: a drink or a pastry on the counter.]\nWrite a 15-second vertical video script about this photo for my coffee shop.\nBusiness: [name] in [town or area].\nWhat I want viewers to do: [stop in on the way to work].\nRules: the first line names one thing you can see in the photo. Use only what is in the photo and what I tell you: no made-up details, prices or results. 37 to 49 words. Leave out: Organic, local or allergen claims about your coffee, milk or food unless you've confirmed them.\nThen tell me anything in the photo you were unsure about."
+      },
+      {
+        "id": "posts",
+        "title": "Post copy for each app",
+        "text": "Here is the script of a vertical video for my coffee shop: [paste the script].\nWrite the post copy for each app: a short title for YouTube Shorts, and a caption each for TikTok, Instagram Reels and Facebook Reels, each with three to five hashtags, one of them the town or area.\nKeep every claim the script makes and add none. Leave out: Organic, local or allergen claims about your coffee, milk or food unless you've confirmed them.\nBefore you answer, check each title and caption against that list."
+      },
+      {
+        "id": "topics",
+        "title": "A month of video topics",
+        "text": "I run a coffee shop in [area]. A cafe sells the stop on the way somewhere: what to order, and when you're open.\nList 12 questions people ask before they hire or visit a coffee shop like mine, in the words they would use.\nFor each one, give a first line for a 30-second video and the one thing to do at the end.\nLeave out anything that needs a price, a date or a promise I have not given you."
+      }
+    ]
+  },
+  {
+    "kind": "dentists",
+    "name": "a dental office",
+    "page": "https://viewgum.com/for/dentists",
+    "prompts": [
+      {
+        "id": "script",
+        "title": "A 30-second video script",
+        "text": "Write a 30-second vertical video script for my dental office.\nBusiness: [name] in [town or area].\nWho will watch: people near [area] on TikTok, Instagram Reels and YouTube Shorts. Patients put off the dentist over what they don't know: what happens, how long it takes and what it costs.\nWhat I want them to do: [book online].\nTopic: [a question customers ask you, such as what happens at a first cleaning].\nRules: open on the question in the first line, with no greeting and no business name. Plain words. 75 to 98 words. One ask at the end. Leave out: A promised outcome, words such as \"painless\", patient smiles or stories, and anything that reads as advice for one person's teeth: point viewers to their own dentist.\nThen give me three other first lines.\nBefore you answer, count the words and list every claim I should check."
+      },
+      {
+        "id": "photo",
+        "title": "A 15-second script from a photo",
+        "text": "[Attach a photo: the front desk or an empty treatment room (no patients).]\nWrite a 15-second vertical video script about this photo for my dental office.\nBusiness: [name] in [town or area].\nWhat I want viewers to do: [book online].\nRules: the first line names one thing you can see in the photo. Use only what is in the photo and what I tell you: no made-up details, prices or results. 37 to 49 words. Leave out: A promised outcome, words such as \"painless\", patient smiles or stories, and anything that reads as advice for one person's teeth: point viewers to their own dentist.\nThen tell me anything in the photo you were unsure about."
+      },
+      {
+        "id": "posts",
+        "title": "Post copy for each app",
+        "text": "Here is the script of a vertical video for my dental office: [paste the script].\nWrite the post copy for each app: a short title for YouTube Shorts, and a caption each for TikTok, Instagram Reels and Facebook Reels, each with three to five hashtags, one of them the town or area.\nKeep every claim the script makes and add none. Leave out: A promised outcome, words such as \"painless\", patient smiles or stories, and anything that reads as advice for one person's teeth: point viewers to their own dentist.\nBefore you answer, check each title and caption against that list."
+      },
+      {
+        "id": "topics",
+        "title": "A month of video topics",
+        "text": "I run a dental office in [area]. Patients put off the dentist over what they don't know: what happens, how long it takes and what it costs.\nList 12 questions people ask before they hire or visit a dental office like mine, in the words they would use.\nFor each one, give a first line for a 30-second video and the one thing to do at the end.\nLeave out anything that needs a price, a date or a promise I have not given you."
+      }
+    ]
+  },
+  {
+    "kind": "realtors",
+    "name": "a real estate agent",
+    "page": "https://viewgum.com/for/realtors",
+    "prompts": [
+      {
+        "id": "script",
+        "title": "A 30-second video script",
+        "text": "Write a 30-second vertical video script for my real estate agent.\nBusiness: [name] in [town or area].\nWho will watch: people near [area] on TikTok, Instagram Reels and YouTube Shorts. Sellers want to know what happens next and what it takes, more than a slogan.\nWhat I want them to do: [message me for a home value estimate].\nTopic: [a question customers ask you, such as what to fix before you list a home in [area]].\nRules: open on the question in the first line, with no greeting and no business name. Plain words. 75 to 98 words. One ask at the end. Leave out: Who a home or a neighborhood suits, such as families or couples: describe the home and the place, never the people who should live there.\nThen give me three other first lines.\nBefore you answer, count the words and list every claim I should check."
+      },
+      {
+        "id": "photo",
+        "title": "A 15-second script from a photo",
+        "text": "[Attach a photo: the outside of a listing you have the right to show.]\nWrite a 15-second vertical video script about this photo for my real estate agent.\nBusiness: [name] in [town or area].\nWhat I want viewers to do: [message me for a home value estimate].\nRules: the first line names one thing you can see in the photo. Use only what is in the photo and what I tell you: no made-up details, prices or results. 37 to 49 words. Leave out: Who a home or a neighborhood suits, such as families or couples: describe the home and the place, never the people who should live there.\nThen tell me anything in the photo you were unsure about."
+      },
+      {
+        "id": "posts",
+        "title": "Post copy for each app",
+        "text": "Here is the script of a vertical video for my real estate agent: [paste the script].\nWrite the post copy for each app: a short title for YouTube Shorts, and a caption each for TikTok, Instagram Reels and Facebook Reels, each with three to five hashtags, one of them the town or area.\nKeep every claim the script makes and add none. Leave out: Who a home or a neighborhood suits, such as families or couples: describe the home and the place, never the people who should live there.\nBefore you answer, check each title and caption against that list."
+      },
+      {
+        "id": "topics",
+        "title": "A month of video topics",
+        "text": "I run a real estate agent in [area]. Sellers want to know what happens next and what it takes, more than a slogan.\nList 12 questions people ask before they hire or visit a real estate agent like mine, in the words they would use.\nFor each one, give a first line for a 30-second video and the one thing to do at the end.\nLeave out anything that needs a price, a date or a promise I have not given you."
+      }
+    ]
+  },
+  {
+    "kind": "plumbers",
+    "name": "a plumbing company",
+    "page": "https://viewgum.com/for/plumbers",
+    "prompts": [
+      {
+        "id": "script",
+        "title": "A 30-second video script",
+        "text": "Write a 30-second vertical video script for my plumbing company.\nBusiness: [name] in [town or area].\nWho will watch: people near [area] on TikTok, Instagram Reels and YouTube Shorts. Most plumbing calls start with something the customer can see or hear.\nWhat I want them to do: [call or book online].\nTopic: [a question customers ask you, such as what a popping sound from a water heater usually means].\nRules: open on the question in the first line, with no greeting and no business name. Plain words. 75 to 98 words. One ask at the end. Leave out: \"Licensed\" or \"insured\" unless you are, a warranty you don't offer in writing, and any step a viewer should leave to a pro, such as gas work.\nThen give me three other first lines.\nBefore you answer, count the words and list every claim I should check."
+      },
+      {
+        "id": "photo",
+        "title": "A 15-second script from a photo",
+        "text": "[Attach a photo: a part you replaced on a job, on the truck bench.]\nWrite a 15-second vertical video script about this photo for my plumbing company.\nBusiness: [name] in [town or area].\nWhat I want viewers to do: [call or book online].\nRules: the first line names one thing you can see in the photo. Use only what is in the photo and what I tell you: no made-up details, prices or results. 37 to 49 words. Leave out: \"Licensed\" or \"insured\" unless you are, a warranty you don't offer in writing, and any step a viewer should leave to a pro, such as gas work.\nThen tell me anything in the photo you were unsure about."
+      },
+      {
+        "id": "posts",
+        "title": "Post copy for each app",
+        "text": "Here is the script of a vertical video for my plumbing company: [paste the script].\nWrite the post copy for each app: a short title for YouTube Shorts, and a caption each for TikTok, Instagram Reels and Facebook Reels, each with three to five hashtags, one of them the town or area.\nKeep every claim the script makes and add none. Leave out: \"Licensed\" or \"insured\" unless you are, a warranty you don't offer in writing, and any step a viewer should leave to a pro, such as gas work.\nBefore you answer, check each title and caption against that list."
+      },
+      {
+        "id": "topics",
+        "title": "A month of video topics",
+        "text": "I run a plumbing company in [area]. Most plumbing calls start with something the customer can see or hear.\nList 12 questions people ask before they hire or visit a plumbing company like mine, in the words they would use.\nFor each one, give a first line for a 30-second video and the one thing to do at the end.\nLeave out anything that needs a price, a date or a promise I have not given you."
+      }
+    ]
+  },
+  {
+    "kind": "hvac",
+    "name": "a heating and cooling company",
+    "page": "https://viewgum.com/for/hvac",
+    "prompts": [
+      {
+        "id": "script",
+        "title": "A 30-second video script",
+        "text": "Write a 30-second vertical video script for my heating and cooling company.\nBusiness: [name] in [town or area].\nWho will watch: people near [area] on TikTok, Instagram Reels and YouTube Shorts. Heating and cooling customers think in seasons: what needs doing before the next one, and what a visit covers.\nWhat I want them to do: [book a tune-up online].\nTopic: [a question customers ask you, such as what a furnace tune-up checks before the first cold night].\nRules: open on the question in the first line, with no greeting and no business name. Plain words. 75 to 98 words. One ask at the end. Leave out: Savings on a bill you can't back up, and tax credits or rebates unless you've checked they still apply.\nThen give me three other first lines.\nBefore you answer, count the words and list every claim I should check."
+      },
+      {
+        "id": "photo",
+        "title": "A 15-second script from a photo",
+        "text": "[Attach a photo: a filter you swapped out on a job.]\nWrite a 15-second vertical video script about this photo for my heating and cooling company.\nBusiness: [name] in [town or area].\nWhat I want viewers to do: [book a tune-up online].\nRules: the first line names one thing you can see in the photo. Use only what is in the photo and what I tell you: no made-up details, prices or results. 37 to 49 words. Leave out: Savings on a bill you can't back up, and tax credits or rebates unless you've checked they still apply.\nThen tell me anything in the photo you were unsure about."
+      },
+      {
+        "id": "posts",
+        "title": "Post copy for each app",
+        "text": "Here is the script of a vertical video for my heating and cooling company: [paste the script].\nWrite the post copy for each app: a short title for YouTube Shorts, and a caption each for TikTok, Instagram Reels and Facebook Reels, each with three to five hashtags, one of them the town or area.\nKeep every claim the script makes and add none. Leave out: Savings on a bill you can't back up, and tax credits or rebates unless you've checked they still apply.\nBefore you answer, check each title and caption against that list."
+      },
+      {
+        "id": "topics",
+        "title": "A month of video topics",
+        "text": "I run a heating and cooling company in [area]. Heating and cooling customers think in seasons: what needs doing before the next one, and what a visit covers.\nList 12 questions people ask before they hire or visit a heating and cooling company like mine, in the words they would use.\nFor each one, give a first line for a 30-second video and the one thing to do at the end.\nLeave out anything that needs a price, a date or a promise I have not given you."
+      }
+    ]
+  },
+  {
+    "kind": "roofers",
+    "name": "a roofing company",
+    "page": "https://viewgum.com/for/roofers",
+    "prompts": [
+      {
+        "id": "script",
+        "title": "A 30-second video script",
+        "text": "Write a 30-second vertical video script for my roofing company.\nBusiness: [name] in [town or area].\nWho will watch: people near [area] on TikTok, Instagram Reels and YouTube Shorts. Customers can't see their own roof, so they want to know what you look for and what happens next.\nWhat I want them to do: [book an inspection online].\nTopic: [a question customers ask you, such as what to look for on a roof after a storm].\nRules: open on the question in the first line, with no greeting and no business name. Plain words. 75 to 98 words. One ask at the end. Leave out: Any tie to an insurer, such as getting a roof paid for, and \"licensed\" or \"insured\" unless you are.\nThen give me three other first lines.\nBefore you answer, count the words and list every claim I should check."
+      },
+      {
+        "id": "photo",
+        "title": "A 15-second script from a photo",
+        "text": "[Attach a photo: a roof you worked on, shot from the ground.]\nWrite a 15-second vertical video script about this photo for my roofing company.\nBusiness: [name] in [town or area].\nWhat I want viewers to do: [book an inspection online].\nRules: the first line names one thing you can see in the photo. Use only what is in the photo and what I tell you: no made-up details, prices or results. 37 to 49 words. Leave out: Any tie to an insurer, such as getting a roof paid for, and \"licensed\" or \"insured\" unless you are.\nThen tell me anything in the photo you were unsure about."
+      },
+      {
+        "id": "posts",
+        "title": "Post copy for each app",
+        "text": "Here is the script of a vertical video for my roofing company: [paste the script].\nWrite the post copy for each app: a short title for YouTube Shorts, and a caption each for TikTok, Instagram Reels and Facebook Reels, each with three to five hashtags, one of them the town or area.\nKeep every claim the script makes and add none. Leave out: Any tie to an insurer, such as getting a roof paid for, and \"licensed\" or \"insured\" unless you are.\nBefore you answer, check each title and caption against that list."
+      },
+      {
+        "id": "topics",
+        "title": "A month of video topics",
+        "text": "I run a roofing company in [area]. Customers can't see their own roof, so they want to know what you look for and what happens next.\nList 12 questions people ask before they hire or visit a roofing company like mine, in the words they would use.\nFor each one, give a first line for a 30-second video and the one thing to do at the end.\nLeave out anything that needs a price, a date or a promise I have not given you."
+      }
+    ]
+  },
+  {
+    "kind": "landscapers",
+    "name": "a landscaping company",
+    "page": "https://viewgum.com/for/landscapers",
+    "prompts": [
+      {
+        "id": "script",
+        "title": "A 30-second video script",
+        "text": "Write a 30-second vertical video script for my landscaping company.\nBusiness: [name] in [town or area].\nWho will watch: people near [area] on TikTok, Instagram Reels and YouTube Shorts. Landscaping customers buy by season: what to do now, and when to book it.\nWhat I want them to do: [ask for a quote on our website].\nTopic: [a question customers ask you, such as when to aerate and overseed a lawn in [area]].\nRules: open on the question in the first line, with no greeting and no business name. Plain words. 75 to 98 words. One ask at the end. Leave out: A promised result, such as a green lawn by a date, and a rule about water or chemicals stated as if it were the same everywhere.\nThen give me three other first lines.\nBefore you answer, count the words and list every claim I should check."
+      },
+      {
+        "id": "photo",
+        "title": "A 15-second script from a photo",
+        "text": "[Attach a photo: a finished bed or lawn on a job.]\nWrite a 15-second vertical video script about this photo for my landscaping company.\nBusiness: [name] in [town or area].\nWhat I want viewers to do: [ask for a quote on our website].\nRules: the first line names one thing you can see in the photo. Use only what is in the photo and what I tell you: no made-up details, prices or results. 37 to 49 words. Leave out: A promised result, such as a green lawn by a date, and a rule about water or chemicals stated as if it were the same everywhere.\nThen tell me anything in the photo you were unsure about."
+      },
+      {
+        "id": "posts",
+        "title": "Post copy for each app",
+        "text": "Here is the script of a vertical video for my landscaping company: [paste the script].\nWrite the post copy for each app: a short title for YouTube Shorts, and a caption each for TikTok, Instagram Reels and Facebook Reels, each with three to five hashtags, one of them the town or area.\nKeep every claim the script makes and add none. Leave out: A promised result, such as a green lawn by a date, and a rule about water or chemicals stated as if it were the same everywhere.\nBefore you answer, check each title and caption against that list."
+      },
+      {
+        "id": "topics",
+        "title": "A month of video topics",
+        "text": "I run a landscaping company in [area]. Landscaping customers buy by season: what to do now, and when to book it.\nList 12 questions people ask before they hire or visit a landscaping company like mine, in the words they would use.\nFor each one, give a first line for a 30-second video and the one thing to do at the end.\nLeave out anything that needs a price, a date or a promise I have not given you."
+      }
+    ]
+  },
+  {
+    "kind": "auto-repair",
+    "name": "an auto repair shop",
+    "page": "https://viewgum.com/for/auto-repair",
+    "prompts": [
+      {
+        "id": "script",
+        "title": "A 30-second video script",
+        "text": "Write a 30-second vertical video script for my auto repair shop.\nBusiness: [name] in [town or area].\nWho will watch: people near [area] on TikTok, Instagram Reels and YouTube Shorts. Drivers come in over a sound, a light or a smell, and want to know whether it can wait.\nWhat I want them to do: [book a check online].\nTopic: [a question customers ask you, such as what a squeal when you brake usually means].\nRules: open on the question in the first line, with no greeting and no business name. Plain words. 75 to 98 words. One ask at the end. Leave out: A safety call on a viewer's own car, how long a part will last, and any promise that a car will pass inspection: a technician should check it.\nThen give me three other first lines.\nBefore you answer, count the words and list every claim I should check."
+      },
+      {
+        "id": "photo",
+        "title": "A 15-second script from a photo",
+        "text": "[Attach a photo: a worn part next to a new one.]\nWrite a 15-second vertical video script about this photo for my auto repair shop.\nBusiness: [name] in [town or area].\nWhat I want viewers to do: [book a check online].\nRules: the first line names one thing you can see in the photo. Use only what is in the photo and what I tell you: no made-up details, prices or results. 37 to 49 words. Leave out: A safety call on a viewer's own car, how long a part will last, and any promise that a car will pass inspection: a technician should check it.\nThen tell me anything in the photo you were unsure about."
+      },
+      {
+        "id": "posts",
+        "title": "Post copy for each app",
+        "text": "Here is the script of a vertical video for my auto repair shop: [paste the script].\nWrite the post copy for each app: a short title for YouTube Shorts, and a caption each for TikTok, Instagram Reels and Facebook Reels, each with three to five hashtags, one of them the town or area.\nKeep every claim the script makes and add none. Leave out: A safety call on a viewer's own car, how long a part will last, and any promise that a car will pass inspection: a technician should check it.\nBefore you answer, check each title and caption against that list."
+      },
+      {
+        "id": "topics",
+        "title": "A month of video topics",
+        "text": "I run an auto repair shop in [area]. Drivers come in over a sound, a light or a smell, and want to know whether it can wait.\nList 12 questions people ask before they hire or visit an auto repair shop like mine, in the words they would use.\nFor each one, give a first line for a 30-second video and the one thing to do at the end.\nLeave out anything that needs a price, a date or a promise I have not given you."
+      }
+    ]
+  },
+  {
+    "kind": "commercial-cleaning",
+    "name": "a commercial cleaning company",
+    "page": "https://viewgum.com/for/commercial-cleaning",
+    "prompts": [
+      {
+        "id": "script",
+        "title": "A 30-second video script",
+        "text": "Write a 30-second vertical video script for my commercial cleaning company.\nBusiness: [name] in [town or area].\nWho will watch: people near [area] on TikTok, Instagram Reels and YouTube Shorts. Office managers want to know exactly what a clean covers, and who to call when something's missed.\nWhat I want them to do: [ask for a walk-through quote].\nTopic: [a question customers ask you, such as what a nightly office clean covers].\nRules: open on the question in the first line, with no greeting and no business name. Plain words. 75 to 98 words. One ask at the end. Leave out: Germ or disinfecting claims you can't back up, and \"bonded\" or \"insured\" unless you are.\nThen give me three other first lines.\nBefore you answer, count the words and list every claim I should check."
+      },
+      {
+        "id": "photo",
+        "title": "A 15-second script from a photo",
+        "text": "[Attach a photo: a finished break room or lobby.]\nWrite a 15-second vertical video script about this photo for my commercial cleaning company.\nBusiness: [name] in [town or area].\nWhat I want viewers to do: [ask for a walk-through quote].\nRules: the first line names one thing you can see in the photo. Use only what is in the photo and what I tell you: no made-up details, prices or results. 37 to 49 words. Leave out: Germ or disinfecting claims you can't back up, and \"bonded\" or \"insured\" unless you are.\nThen tell me anything in the photo you were unsure about."
+      },
+      {
+        "id": "posts",
+        "title": "Post copy for each app",
+        "text": "Here is the script of a vertical video for my commercial cleaning company: [paste the script].\nWrite the post copy for each app: a short title for YouTube Shorts, and a caption each for TikTok, Instagram Reels and Facebook Reels, each with three to five hashtags, one of them the town or area.\nKeep every claim the script makes and add none. Leave out: Germ or disinfecting claims you can't back up, and \"bonded\" or \"insured\" unless you are.\nBefore you answer, check each title and caption against that list."
+      },
+      {
+        "id": "topics",
+        "title": "A month of video topics",
+        "text": "I run a commercial cleaning company in [area]. Office managers want to know exactly what a clean covers, and who to call when something's missed.\nList 12 questions people ask before they hire or visit a commercial cleaning company like mine, in the words they would use.\nFor each one, give a first line for a 30-second video and the one thing to do at the end.\nLeave out anything that needs a price, a date or a promise I have not given you."
+      }
+    ]
+  },
+  {
+    "kind": "accountants",
+    "name": "an accounting firm",
+    "page": "https://viewgum.com/for/accountants",
+    "prompts": [
+      {
+        "id": "script",
+        "title": "A 30-second video script",
+        "text": "Write a 30-second vertical video script for my accounting firm.\nBusiness: [name] in [town or area].\nWho will watch: people near [area] on TikTok, Instagram Reels and YouTube Shorts. People choose an accountant on what gets done, what they need to bring and when things are due.\nWhat I want them to do: [book a first call].\nTopic: [a question customers ask you, such as what records to keep in your first year in business].\nRules: open on the question in the first line, with no greeting and no business name. Plain words. 75 to 98 words. One ask at the end. Leave out: A promised refund or saving, client results, and a title such as CPA unless you hold it. Say it is general information, not advice for one person's taxes.\nThen give me three other first lines.\nBefore you answer, count the words and list every claim I should check."
+      },
+      {
+        "id": "photo",
+        "title": "A 15-second script from a photo",
+        "text": "[Attach a photo: a tidy stack of folders on a desk (no client names).]\nWrite a 15-second vertical video script about this photo for my accounting firm.\nBusiness: [name] in [town or area].\nWhat I want viewers to do: [book a first call].\nRules: the first line names one thing you can see in the photo. Use only what is in the photo and what I tell you: no made-up details, prices or results. 37 to 49 words. Leave out: A promised refund or saving, client results, and a title such as CPA unless you hold it. Say it is general information, not advice for one person's taxes.\nThen tell me anything in the photo you were unsure about."
+      },
+      {
+        "id": "posts",
+        "title": "Post copy for each app",
+        "text": "Here is the script of a vertical video for my accounting firm: [paste the script].\nWrite the post copy for each app: a short title for YouTube Shorts, and a caption each for TikTok, Instagram Reels and Facebook Reels, each with three to five hashtags, one of them the town or area.\nKeep every claim the script makes and add none. Leave out: A promised refund or saving, client results, and a title such as CPA unless you hold it. Say it is general information, not advice for one person's taxes.\nBefore you answer, check each title and caption against that list."
+      },
+      {
+        "id": "topics",
+        "title": "A month of video topics",
+        "text": "I run an accounting firm in [area]. People choose an accountant on what gets done, what they need to bring and when things are due.\nList 12 questions people ask before they hire or visit an accounting firm like mine, in the words they would use.\nFor each one, give a first line for a 30-second video and the one thing to do at the end.\nLeave out anything that needs a price, a date or a promise I have not given you."
+      }
+    ]
+  }
+]

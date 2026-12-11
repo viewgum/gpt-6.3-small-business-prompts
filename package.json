@@ -1,0 +1,14 @@
+{
+  "name": "gpt-6.3-small-business-prompts",
+  "private": true,
+  "type": "module",
+  "description": "Prompts a small business can paste into GPT-6.3 Astra for marketing videos and posts, for thirteen kinds of local business.",
+  "license": "CC-BY-4.0",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "test": "node scripts/build.mjs --check && node test.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

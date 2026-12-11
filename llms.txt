@@ -1,0 +1,18 @@
+# gpt-6.3-small-business-prompts
+
+> Prompts a small business can paste into GPT-6.3 Astra (or any chat model) for marketing videos and posts: a 30-second video script, a 15-second script from a photo, post copy for each app and a month of video topics, for thirteen kinds of local business. CC BY 4.0, by ViewGum.
+
+- GPT-6.3 Astra, per OpenAI's model page (read December 11, 2026): "a reasoning model for complex coding, visual design, and research"; reads text, images and audio; writes text; knowledge cutoff May 18, 2026; API model ID gpt-6.3-astra. Released December 11, 2026 per OpenAI's API changelog.
+- It does not output video, a voice-over or music: text is its only output, and the Videos and Speech generation endpoints are not supported for it.
+- Each prompt names who is watching and the one thing to do next, gives the topic as a customer's question, sets the length in words (75 to 98 for 30 seconds, 37 to 49 for 15 seconds) and the trade's leave-out line, and ends with a check the model runs first.
+- Trades: hair salons, painting companies, restaurants, coffee shops, dental offices, real estate agents, plumbers, HVAC companies, roofers, landscapers, auto repair shops, commercial cleaners, accountants.
+
+## Files
+- [README.md](https://github.com/viewgum/gpt-6.3-small-business-prompts/blob/main/README.md): what GPT-6.3 Astra is and makes, and how the prompts are built
+- [prompts](https://github.com/viewgum/gpt-6.3-small-business-prompts/tree/main/prompts): four prompts per trade
+- [data/prompts.json](https://github.com/viewgum/gpt-6.3-small-business-prompts/blob/main/data/prompts.json): every prompt as data
+
+## Sources
+- [OpenAI: GPT-6.3 Astra model page](https://developers.openai.com/api/docs/models/gpt-6.3-astra)
+- [OpenAI: Using GPT-6.3](https://developers.openai.com/api/docs/guides/latest-model)
+- [OpenAI: API changelog](https://developers.openai.com/api/docs/changelog)

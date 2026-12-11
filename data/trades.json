@@ -1,0 +1,146 @@
+[
+  {
+    "kind": "hair-salons",
+    "name": "a hair salon",
+    "plural": "hair salons",
+    "wants": "Someone choosing a salon wants to know what a first visit is like, and whether you do the look they have in mind.",
+    "leaveOut": "What a product or service does to hair or skin, promised or lasting results, and a client's photo without their written permission.",
+    "page": "https://viewgum.com/for/hair-salons",
+    "topic": "what happens at a first color appointment",
+    "photo": "a finished cut or color (with the client's written permission)",
+    "ask": "book a first visit online"
+  },
+  {
+    "kind": "painters",
+    "name": "a painting company",
+    "plural": "painting companies",
+    "wants": "Homeowners choosing a painter want to see how the prep is done, how long the job takes and how their home is protected.",
+    "leaveOut": "Lead-safe certification unless your firm holds it, promised results that depend on the surface or the weather, and a client's home without their written permission.",
+    "leaveOutSource": "https://www.epa.gov/lead/lead-renovation-repair-and-painting-program-rules",
+    "page": "https://viewgum.com/for/painters",
+    "topic": "how to tell when outside paint needs redoing",
+    "photo": "a wall mid-prep: scraped, sanded or primed",
+    "ask": "book an estimate on our website"
+  },
+  {
+    "kind": "restaurants",
+    "name": "a restaurant",
+    "plural": "restaurants",
+    "wants": "People deciding where to eat want one dish they can picture and a reason to come this week.",
+    "leaveOut": "Allergen, gluten-free, organic or local claims your kitchen hasn't confirmed, and alcohol shown to or aimed at anyone under 21.",
+    "page": "https://viewgum.com/for/restaurants",
+    "topic": "what to order on a first visit",
+    "photo": "one dish",
+    "ask": "order ahead on our website, or come in tonight"
+  },
+  {
+    "kind": "cafes",
+    "name": "a coffee shop",
+    "plural": "coffee shops",
+    "wants": "A cafe sells the stop on the way somewhere: what to order, and when you're open.",
+    "leaveOut": "Organic, local or allergen claims about your coffee, milk or food unless you've confirmed them.",
+    "page": "https://viewgum.com/for/cafes",
+    "topic": "what to try if you've never been in",
+    "photo": "a drink or a pastry on the counter",
+    "ask": "stop in on the way to work"
+  },
+  {
+    "kind": "dentists",
+    "name": "a dental office",
+    "plural": "dental offices",
+    "wants": "Patients put off the dentist over what they don't know: what happens, how long it takes and what it costs.",
+    "leaveOut": "A promised outcome, words such as \"painless\", patient smiles or stories, and anything that reads as advice for one person's teeth: point viewers to their own dentist.",
+    "page": "https://viewgum.com/for/dentists",
+    "topic": "what happens at a first cleaning",
+    "photo": "the front desk or an empty treatment room (no patients)",
+    "ask": "book online"
+  },
+  {
+    "kind": "realtors",
+    "name": "a real estate agent",
+    "plural": "real estate agents",
+    "wants": "Sellers want to know what happens next and what it takes, more than a slogan.",
+    "leaveOut": "Who a home or a neighborhood suits, such as families or couples: describe the home and the place, never the people who should live there.",
+    "page": "https://viewgum.com/for/realtors",
+    "topic": "what to fix before you list a home in [area]",
+    "photo": "the outside of a listing you have the right to show",
+    "ask": "message me for a home value estimate"
+  },
+  {
+    "kind": "plumbers",
+    "name": "a plumbing company",
+    "plural": "plumbers",
+    "wants": "Most plumbing calls start with something the customer can see or hear.",
+    "leaveOut": "\"Licensed\" or \"insured\" unless you are, a warranty you don't offer in writing, and any step a viewer should leave to a pro, such as gas work.",
+    "page": "https://viewgum.com/for/plumbers",
+    "topic": "what a popping sound from a water heater usually means",
+    "photo": "a part you replaced on a job, on the truck bench",
+    "ask": "call or book online"
+  },
+  {
+    "kind": "hvac",
+    "name": "a heating and cooling company",
+    "plural": "HVAC companies",
+    "wants": "Heating and cooling customers think in seasons: what needs doing before the next one, and what a visit covers.",
+    "leaveOut": "Savings on a bill you can't back up, and tax credits or rebates unless you've checked they still apply.",
+    "page": "https://viewgum.com/for/hvac",
+    "topic": "what a furnace tune-up checks before the first cold night",
+    "photo": "a filter you swapped out on a job",
+    "ask": "book a tune-up online"
+  },
+  {
+    "kind": "roofers",
+    "name": "a roofing company",
+    "plural": "roofers",
+    "wants": "Customers can't see their own roof, so they want to know what you look for and what happens next.",
+    "leaveOut": "Any tie to an insurer, such as getting a roof paid for, and \"licensed\" or \"insured\" unless you are.",
+    "page": "https://viewgum.com/for/roofers",
+    "topic": "what to look for on a roof after a storm",
+    "photo": "a roof you worked on, shot from the ground",
+    "ask": "book an inspection online"
+  },
+  {
+    "kind": "landscapers",
+    "name": "a landscaping company",
+    "plural": "landscapers",
+    "wants": "Landscaping customers buy by season: what to do now, and when to book it.",
+    "leaveOut": "A promised result, such as a green lawn by a date, and a rule about water or chemicals stated as if it were the same everywhere.",
+    "page": "https://viewgum.com/for/landscapers",
+    "topic": "when to aerate and overseed a lawn in [area]",
+    "photo": "a finished bed or lawn on a job",
+    "ask": "ask for a quote on our website"
+  },
+  {
+    "kind": "auto-repair",
+    "name": "an auto repair shop",
+    "plural": "auto repair shops",
+    "wants": "Drivers come in over a sound, a light or a smell, and want to know whether it can wait.",
+    "leaveOut": "A safety call on a viewer's own car, how long a part will last, and any promise that a car will pass inspection: a technician should check it.",
+    "page": "https://viewgum.com/for/auto-repair",
+    "topic": "what a squeal when you brake usually means",
+    "photo": "a worn part next to a new one",
+    "ask": "book a check online"
+  },
+  {
+    "kind": "commercial-cleaning",
+    "name": "a commercial cleaning company",
+    "plural": "commercial cleaners",
+    "wants": "Office managers want to know exactly what a clean covers, and who to call when something's missed.",
+    "leaveOut": "Germ or disinfecting claims you can't back up, and \"bonded\" or \"insured\" unless you are.",
+    "page": "https://viewgum.com/for/commercial-cleaning",
+    "topic": "what a nightly office clean covers",
+    "photo": "a finished break room or lobby",
+    "ask": "ask for a walk-through quote"
+  },
+  {
+    "kind": "accountants",
+    "name": "an accounting firm",
+    "plural": "accountants",
+    "wants": "People choose an accountant on what gets done, what they need to bring and when things are due.",
+    "leaveOut": "A promised refund or saving, client results, and a title such as CPA unless you hold it. Say it is general information, not advice for one person's taxes.",
+    "page": "https://viewgum.com/for/accountants",
+    "topic": "what records to keep in your first year in business",
+    "photo": "a tidy stack of folders on a desk (no client names)",
+    "ask": "book a first call"
+  }
+]
