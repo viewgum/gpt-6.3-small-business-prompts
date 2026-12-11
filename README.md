@@ -82,4 +82,4 @@ Edit `data/trades.json`, then `node scripts/build.mjs` and `npm test` (Node 18 o
 [CC BY 4.0](LICENSE). Credit "ViewGum" with a link to this repository.
 
 GPT-6.3 Astra writes the words; the video is a separate job. ViewGum turns a script into a finished vertical short with a voice,
-pictures, captions and music, priced before it starts, and GPT-6.3 Astra is in early access there: https://viewgum.com
+pictures, captions and music, priced before it starts, and anyone can pick GPT-6.3 Astra there by the Make button: https://viewgum.com
